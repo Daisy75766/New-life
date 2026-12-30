@@ -1,0 +1,378 @@
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b1428;
+    color: #ffffff;
+}
+
+
+/* COLOR THEME
+   Navy Blue + Gold
+========================= */
+
+:root {
+    --navy: #0b1428;
+    --blue: #142747;
+    --gold: #f5c542;
+    --white: #ffffff;
+    --light: #dce4f0;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+header {
+    background-color: #101e38;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #293b5b;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 70px 8%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.welcome {
+    color: var(--gold);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: var(--gold);
+}
+
+.home-content h2 {
+    color: #dce4f0;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.intro {
+    line-height: 1.8;
+    color: #dce4f0;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: var(--gold);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+
+/* PROFILE IMAGE */
+
+.home-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--gold);
+    box-shadow: 0 0 25px #f5c54255;
+}
+
+
+/* =========================
+   COMMON SECTION SETTINGS
+========================= */
+
+section {
+    padding: 75px 8%;
+    scroll-margin-top: 75px;
+}
+
+section:nth-of-type(even) {
+    background-color: #101e38;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--gold);
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: var(--light);
+    line-height: 2;
+    font-size: 17px;
+}
+
+
+/* =========================
+   EDUCATION & PROJECT CARDS
+========================= */
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: #142747;
+    border: 1px solid #d9ad36;
+    padding: 30px;
+    width: 280px;
+    min-height: 150px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px #f5c54230;
+}
+
+.card h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--light);
+    line-height: 1.7;
+}
+
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background-color: #142747;
+    border: 1px solid var(--gold);
+    padding: 18px 30px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background-color: var(--gold);
+    color: var(--navy);
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   EXPERIENCE SECTION
+========================= */
+
+.experience-box {
+    max-width: 750px;
+    margin: auto;
+    background-color: #142747;
+    border-left: 5px solid var(--gold);
+    padding: 35px;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.experience-box h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.experience-box h4 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.experience-box p {
+    color: var(--light);
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+    background-color: #142747;
+    border: 1px solid var(--gold);
+    padding: 30px;
+    border-radius: 10px;
+    line-height: 2.3;
+}
+
+.contact-box strong {
+    color: var(--gold);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #071020;
+    text-align: center;
+    padding: 25px;
+    color: #dce4f0;
+    line-height: 2;
+    border-top: 1px solid #293b5b;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h2 {
+        font-size: 21px;
+    }
+
+    .home-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+}
